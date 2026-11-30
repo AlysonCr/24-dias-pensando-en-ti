@@ -1,0 +1,915 @@
+
+/* =====================================
+   1. COLORES Y ESTILOS GENERALES
+===================================== */
+
+:root {
+    --cream: #FFF8F2;
+    --pink-light: #F8E5E9;
+    --pink: #D9A5B3;
+    --pink-dark: #A66B7C;
+    --gold: #C9A66B;
+    --text: #795361;
+    --white: #FFFCFA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--text);
+    background: radial-gradient(
+        ellipse at top,
+        var(--cream),
+        var(--pink-light)
+    );
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+h1, h2, p {
+    margin: 0;
+}
+
+
+/* =====================================
+   2. PORTADA
+===================================== */
+
+.cover {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.cover-card {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    padding: 65px 35px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    box-shadow: 0 15px 50px #a66b7c20;
+    animation: fadeIn 1s ease;
+}
+
+.cover-card::before {
+    content: '';
+    position: absolute;
+    inset: 10px;
+    border: 1px solid #c9a66b70;
+    border-radius: 14px;
+    pointer-events: none;
+}
+
+.cover-ornament {
+    font-size: 55px;
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+.cover-kicker {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.cover h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 8vw, 80px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--pink-dark);
+}
+
+.cover-dedication {
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+.cover-decoration {
+    font-size: 45px;
+    color: var(--pink);
+    margin: 25px 0;
+}
+
+.cover-description {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+#open-cover {
+    padding: 14px 35px;
+    border: 1px solid var(--pink);
+    border-radius: 40px;
+    background: var(--pink-dark);
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 5px 15px #a66b7c30;
+}
+
+#open-cover:hover {
+    background: #905669;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   3. CALENDARIO
+===================================== */
+
+.calendar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+    animation: fadeIn 0.7s ease;
+}
+
+.calendar-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header-ornament {
+    font-size: 45px;
+    color: var(--pink-dark);
+    margin-top: 15px;
+}
+
+.calendar-header h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 400;
+    color: var(--pink-dark);
+    margin: 15px 0;
+}
+
+.calendar-header p {
+    font-size: 22px;
+}
+
+.calendar-instructions {
+    max-width: 650px;
+    margin: 20px auto;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+#paraguay-date {
+    color: var(--pink-dark);
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+#return-cover,
+#back-top {
+    background: transparent;
+    border: 1px solid var(--pink);
+    border-radius: 25px;
+    padding: 10px 20px;
+    color: var(--pink-dark);
+    font-size: 17px;
+}
+
+#return-cover:hover,
+#back-top:hover {
+    background: var(--pink-light);
+}
+
+
+/* =====================================
+   4. VENTANITAS
+===================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.door {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 180px;
+    padding: 20px 10px;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    color: var(--pink-dark);
+    box-shadow: 0 5px 15px #a66b7c15;
+}
+
+.door::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid #d9a5b380;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.door-icon {
+    font-size: 38px;
+}
+
+.door-number {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.door-label {
+    font-size: 15px;
+}
+
+.door:not(:disabled):hover {
+    transform: translateY(-5px);
+    background: var(--pink-light);
+    box-shadow: 0 10px 20px #a66b7c30;
+}
+
+.door.locked {
+    background: #f9eeee;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+.door-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.lock-mark {
+    font-size: 13px;
+}
+
+.calendar-footer {
+    text-align: center;
+    margin: 40px 0 15px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   5. VISTA DE LAS SORPRESAS
+===================================== */
+
+.detail {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px 20px;
+    animation: fadeIn 0.7s ease;
+}
+
+.detail-card {
+    margin-top: 25px;
+    padding: 45px 30px;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px #a66b7c20;
+}
+
+#detail-ornament {
+    font-size: 50px;
+    color: var(--pink);
+}
+
+#detail-kicker {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+    color: var(--gold);
+    margin: 15px 0;
+}
+
+#detail-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(40px, 7vw, 60px);
+    font-weight: 400;
+    color: var(--pink-dark);
+}
+
+#detail-subtitle {
+    font-size: 21px;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+#surprise-content {
+    margin: 30px 0;
+    padding: 25px 20px;
+    background: var(--cream);
+    border: 1px solid var(--pink-light);
+    border-radius: 12px;
+    font-size: 21px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+#surprise-content p {
+    white-space: pre-wrap;
+}
+
+#surprise-content img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#surprise-content a {
+    display: block;
+    color: var(--pink-dark);
+    margin-top: 20px;
+}
+
+#back-bottom {
+    background: var(--pink-dark);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 19px;
+}
+
+.detail-note {
+    text-align: center;
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 19px;
+}
+
+
+/* =====================================
+   6. ANIMACIONES
+===================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+/* =====================================
+   7. ADAPTACIÓN PARA CELULARES
+===================================== */
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .calendar {
+        padding: 20px 12px;
+    }
+
+    .door {
+        min-height: 140px;
+        padding: 12px 5px;
+    }
+
+    .door-icon {
+        font-size: 28px;
+    }
+
+    .door-number {
+        font-size: 30px;
+    }
+
+    .door-label {
+        font-size: 12px;
+    }
+
+    .door-image {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.door:not(:disabled):hover .door-image {
+    transform: scale(1.12);
+}
+
+#detail-ornament .door-image {
+    width: 110px;
+    height: 110px;
+}
+
+@media (max-width: 600px) {
+    .door .door-image {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+    .cover-card {
+        padding: 45px 20px;
+    }
+
+    .detail-card {
+        padding: 30px 15px;
+    }
+
+    #surprise-content {
+        font-size: 19px;
+        padding: 20px 15px;
+    }
+}
+/* =====================================
+   8. ILUSTRACIONES PERSONALIZADAS
+===================================== */
+
+.door-image {
+    display: block;
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.door:not(:disabled):hover .door-image {
+    transform: scale(1.12);
+}
+
+#detail-ornament .door-image {
+    width: 140px;
+    height: 140px;
+}
+
+.door.locked {
+    opacity: 1;
+    background: #f9eeee;
+}
+
+.door.locked .door-label,
+.door.locked .door-number {
+    opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+    .door .door-image {
+        width: 65px;
+        height: 65px;
+    }
+
+    #detail-ornament .door-image {
+        width: 100px;
+        height: 100px;
+    }
+}
+.door-image {
+    mix-blend-mode: multiply;
+}
+.lock-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #B78091;
+    height: 18px;
+}
+/* =====================================
+   9. VENTANITAS ESTILO CANVA
+===================================== */
+
+.door {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    min-height: 180px;
+    gap: 5px;
+}
+
+/* Ilustración como fondo de la ventanita */
+
+.door .door-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    opacity: 0.50;
+    mix-blend-mode: multiply;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Borde decorativo por encima de la imagen */
+
+.door::before {
+    z-index: 1;
+}
+
+/* Número del día */
+
+.door-number {
+    position: relative;
+    z-index: 2;
+    font-size: 46px;
+    font-weight: 700;
+    color: #8F5E70;
+    margin-top: 20px;
+    text-shadow: 0 1px 8px #ffffff;
+}
+
+/* Texto de la ventanita */
+
+.door-label {
+    position: relative;
+    z-index: 2;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #9C6B7B;
+    text-shadow: 0 1px 5px #ffffff;
+}
+
+/* Candadito en la esquina superior */
+
+.door .lock-mark {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 3;
+}
+
+/* Ventanitas bloqueadas */
+
+.door.locked .door-image {
+    opacity: 0.45;
+}
+
+.door.locked .door-number,
+.door.locked .door-label {
+    opacity: 1;
+}
+
+/* Ventanitas disponibles */
+
+.door:not(:disabled) .door-image {
+    opacity: 0.75;
+}
+
+.door:not(:disabled):hover .door-image {
+    opacity: 0.95;
+    transform: scale(1.08);
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+
+    .door {
+        min-height: 135px;
+    }
+
+    .door .door-image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .door-number {
+        font-size: 36px;
+    }
+
+    .door-label {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .door .lock-mark {
+        top: 8px;
+        right: 8px;
+    }
+}
+
+/* =====================================
+   10. MAGIA Y DESTELLOS
+===================================== */
+
+.magic-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.magic-particle {
+    position: absolute;
+    color: #D4AF77;
+    opacity: 0;
+    text-shadow:
+        0 0 8px #fff,
+        0 0 18px #e9c98e;
+
+    animation: magicSparkle 1.5s ease-out forwards;
+}
+
+@keyframes magicSparkle {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) scale(0.2);
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    65% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translate(var(--x), var(--y))
+            rotate(90deg)
+            scale(1.5);
+    }
+}
+
+/* Resplandor de apertura */
+
+.magic-flash {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    pointer-events: none;
+
+    background: radial-gradient(
+        circle,
+        #fffdf4,
+        #fff4dfaa 35%,
+        transparent 80%
+    );
+
+    animation: magicFlash 1.5s ease forwards;
+}
+
+@keyframes magicFlash {
+    0%, 100% {
+        opacity: 0;
+    }
+
+    45% {
+        opacity: 0.9;
+    }
+}
+
+/* Desaparición de la portada */
+
+.cover.magic-opening .cover-card {
+    animation: magicOpening 0.9s ease forwards;
+}
+
+@keyframes magicOpening {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(1.08);
+        filter: blur(4px);
+    }
+}
+
+/* Aparición encantada */
+
+.calendar.magic-reveal,
+.detail.magic-reveal {
+    animation: magicReveal 1.2s ease both;
+}
+
+@keyframes magicReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+        filter: blur(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+    .magic-particle,
+    .magic-flash,
+    .cover.magic-opening .cover-card,
+    .calendar.magic-reveal,
+    .detail.magic-reveal {
+        animation: none !important;
+    }
+}
+/* =====================================
+   11. PORTADA ESTILO FLOWER KNOWS
+===================================== */
+
+.cover {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #F8E5E9;
+}
+
+.cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+
+    background-image: url('./assets/images/fondo-portada.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0.65;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.cover-card {
+    background: rgba(255, 252, 250, 0.94);
+
+    box-shadow:
+        0 15px 50px #a66b7c25,
+        0 0 40px #e7c99b30;
+}
+@media (max-width: 600px) {
+    .cover {
+        padding: 25px 18px;
+    }
+
+    .cover::before {
+        background-position: center;
+        opacity: 0.75;
+    }
+
+    .cover-card {
+        background: rgba(255, 252, 250, 0.85);
+        backdrop-filter: blur(4px);
+    }
+}
+/* =====================================
+   12. APERTURA MÁGICA DE VENTANITAS
+===================================== */
+
+.door.magic-unlock {
+    animation: enchantedDoor 0.85s ease forwards;
+    z-index: 10;
+}
+
+.door.magic-unlock .door-image {
+    animation: enchantedImage 0.85s ease forwards;
+}
+
+@keyframes enchantedDoor {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+        border-color: #E5C17B;
+        box-shadow:
+            0 0 25px #E5C17B,
+            0 0 50px #F4DCA8,
+            inset 0 0 25px #FFF8E7;
+    }
+
+    100% {
+        transform: scale(1.02);
+        box-shadow: 0 0 35px #E5C17B80;
+    }
+}
+
+@keyframes enchantedImage {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .door.magic-unlock,
+    .door.magic-unlock .door-image {
+        animation: none !important;
+    }
+}
+/* =====================================
+   13. FONDO DEL MUNDO ENCANTADO
+===================================== */
+
+body {
+    background-color: #F8E9ED;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 248, 246, 0.35),
+            rgba(255, 248, 246, 0.35)
+        ),
+        url('./assets/images/fondo-interior.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Permitir que se vea el fondo */
+
+.calendar,
+.detail {
+    background: transparent;
+}
+
+/* Tarjeta de las sorpresas */
+
+.detail-card {
+    background: rgba(255, 252, 250, 0.92);
+
+    backdrop-filter: blur(5px);
+
+    box-shadow:
+        0 15px 50px #a66b7c25,
+        0 0 35px #e7c99b40;
+}
+
+/* Ventanitas ligeramente translúcidas */
+
+.door {
+    background: rgba(255, 250, 248, 0.85);
+}
+
+.door.locked {
+    background: rgba(248, 232, 235, 0.85);
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    body {
+        background-attachment: scroll;
+    }
+}

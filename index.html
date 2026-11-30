@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>24 días pensando en ti ♡</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+    <section id="cover-view" class="cover">
+
+        <div class="cover-card">
+
+            <div class="cover-ornament">୨୧</div>
+
+            <p class="cover-kicker">
+                Un diciembre especial
+            </p>
+
+            <h1>24 días pensando en ti</h1>
+
+            <p class="cover-dedication">
+                Para Lenita, con todo mi cariño
+            </p>
+
+            <div class="cover-decoration">♡</div>
+
+            <p class="cover-description">
+                Para que cada día recuerdes que te adoro.
+            </p>
+
+            <button id="open-cover" type="button">
+                Abrir mi calendario ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALENDARIO -->
+    <section id="calendar-view" class="calendar" hidden>
+
+        <header class="calendar-header">
+
+            <button id="return-cover" type="button">
+                ← Volver a la portada
+            </button>
+
+            <div class="header-ornament">୨୧</div>
+
+            <h1 id="calendar-heading">
+                24 días pensando en ti
+            </h1>
+
+            <p>Para que cada día recuerdes que te adoro.</p>
+
+            <p class="calendar-instructions">
+                Las ventanitas se abren a medianoche,
+                según la hora de Paraguay, para que no
+                las abras todas de una vez, que te conozco.
+            </p>
+
+            <p id="paraguay-date"></p>
+
+        </header>
+
+        <!-- JavaScript generará las 24 ventanitas -->
+        <div id="doors" class="grid"></div>
+
+        <footer class="calendar-footer">
+            Hecho especialmente para ti, mi princesa. ♡
+        </footer>
+
+    </section>
+
+
+    <!-- VISTA DE CADA SORPRESA -->
+    <section id="detail-view" class="detail" hidden>
+
+        <button id="back-top" type="button">
+            ← Volver al calendario
+        </button>
+
+        <div class="detail-card">
+
+            <div id="detail-ornament">♡</div>
+
+            <p id="detail-kicker">
+                Diciembre de 2026
+            </p>
+
+            <h2 id="detail-title"></h2>
+
+            <p id="detail-subtitle"></p>
+
+            <!-- Contenido dinámico de cada día -->
+            <div id="surprise-content"></div>
+
+            <button id="back-bottom" type="button">
+                Volver al calendario ♡
+            </button>
+
+        </div>
+
+        <p class="detail-note">
+            Cada día, una nueva razón para sonreír.
+        </p>
+
+    </section>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
