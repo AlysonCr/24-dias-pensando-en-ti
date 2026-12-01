@@ -8,6 +8,16 @@
         "image": "",
         "song": "",
         "audio": ""
-    }
+    },
+    "2": {
+    "type": "image",
+    "title": "Bajo el mismo cielo",
+    "subtitle": "La distancia no nos quita la luna",
+    "message": "¡Hoy es el día dos, princesa!\n\nHoy quise darte un pequeño dibujito lleno de cariño porque, aunque nos separen miles de kilómetros, compartimos el mismo cielo y la misma luna.\n\nY aunque esta noche no pueda sentarme a tu lado, puedo dibujarnos juntitas, como tanto me gustaría estar.\n\nEspero algún día poder contemplar la luna a tu lado, mi princesa.",
+    "signature": "Con amor,\ntu Alysita. ♡",
+    "image": "assets/images/dibujo-dia-2.jpeg",
+    "song": "",
+    "audio": ""
+}
 
 }
