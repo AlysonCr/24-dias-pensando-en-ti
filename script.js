@@ -279,6 +279,75 @@ if (surprise.message) {
         content.appendChild(image);
     }
 
+    // Mostrar múltiples imágenes con sus frases
+if (Array.isArray(surprise.images)) {
+
+    surprise.images.forEach(item => {
+
+        const container = document.createElement('div');
+
+        container.style.marginTop = '30px';
+        container.style.textAlign = 'center';
+
+        // Mostrar frase de la imagen
+        if (item.caption) {
+
+            const caption = document.createElement('p');
+
+            caption.textContent = item.caption;
+            caption.style.fontStyle = 'italic';
+            caption.style.fontSize = '1.2em';
+            caption.style.marginBottom = '15px';
+
+            container.appendChild(caption);
+        }
+
+        // Mostrar imagen
+        const image = document.createElement('img');
+
+        image.src = item.src;
+        image.alt = item.caption || 'Una imagen especial para ti';
+        image.style.width = item.width || '100%';
+        image.style.maxWidth = '100%';
+        image.style.height = 'auto';
+        image.style.borderRadius = '12px';
+        image.style.display = 'block';
+        image.style.margin = '0 auto';
+
+        container.appendChild(image);
+
+        // Mostrar crédito de la imagen
+        if (item.credit) {
+
+            const credit = document.createElement('p');
+
+            credit.textContent = item.credit;
+            credit.style.fontSize = '0.75em';
+            credit.style.opacity = '0.7';
+            credit.style.marginTop = '8px';
+
+            container.appendChild(credit);
+        }
+
+        content.appendChild(container);
+    });
+}
+
+// Mostrar frase de cierre
+if (surprise.closingPhrase) {
+
+    const closing = document.createElement('p');
+
+    closing.textContent = surprise.closingPhrase;
+    closing.style.fontStyle = 'italic';
+    closing.style.textAlign = 'center';
+    closing.style.fontSize = '1.2em';
+    closing.style.marginTop = '30px';
+    closing.style.marginBottom = '20px';
+
+    content.appendChild(closing);
+}
+
     // Mostrar enlace a una canción
     if (surprise.song) {
 
