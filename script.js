@@ -388,6 +388,10 @@ if (surprise.closingPhrase) {
 
         content.appendChild(audio);
     }
+    // Mostrar minijuego de cumpleaños
+if (surprise.type === 'birthday') {
+    renderBirthdayGame(content, surprise);
+}
 
     calendar.hidden = true;
     detail.hidden = false;
@@ -608,3 +612,243 @@ loadSurprises();
 
 // Actualizar las sorpresas cada 30 segundos
 setInterval(loadSurprises, 30000);
+
+// =====================================
+// 10. MINIJUEGO DE CUMPLEAÑOS
+// =====================================
+
+function renderBirthdayGame(content, surprise) {
+
+    const game = document.createElement('section');
+    game.className = 'birthday-game';
+
+    game.innerHTML = `
+        <h2>En busca de los corazoncitos</h2>
+
+        <p>
+            He escondido cinco corazones para ti.
+            ¡Toca los dibujitos para encontrarlos, princesa!
+        </p>
+
+        <div class="birthday-progress"></div>
+
+        <p class="birthday-counter" aria-live="polite"></p>
+
+        <div class="birthday-grid"></div>
+
+        <div class="birthday-message" 
+             aria-live="polite" hidden></div>
+
+        <div class="birthday-final" hidden></div>
+    `;
+
+    content.appendChild(game);
+
+    const items = [
+        '🎀', '🧸', '🌷', '🎁',
+        '🧁', '🐰', '💌', '🌸',
+        '🎂', '🦋', '🍓', '✨'
+    ];
+
+    const secrets = {
+        1: 0,
+        3: 1,
+        5: 2,
+        8: 3,
+        10: 4
+    };
+
+    const found = new Set();
+
+    const grid = game.querySelector('.birthday-grid');
+    const progress = game.querySelector('.birthday-progress');
+    const counter = game.querySelector('.birthday-counter');
+    const message = game.querySelector('.birthday-message');
+    const final = game.querySelector('.birthday-final');
+
+    function updateProgress() {
+
+        progress.textContent =
+            '♥'.repeat(found.size) +
+            '♡'.repeat(5 - found.size);
+
+        counter.textContent =
+            `${found.size} de 5 corazoncitos encontrados`;
+    }
+
+    updateProgress();
+
+    items.forEach((item, index) => {
+
+        const button = document.createElement('button');
+
+        button.type = 'button';
+        button.className = 'birthday-tile';
+        button.textContent = item;
+
+        button.setAttribute(
+            'aria-label',
+            `Buscar corazón en ${item}`
+        );
+
+        button.addEventListener('click', () => {
+
+            message.hidden = false;
+
+            if (secrets[index] !== undefined) {
+
+                const heartIndex = secrets[index];
+                const heart = surprise.hearts[heartIndex];
+
+                const isNew = !found.has(heartIndex);
+
+                found.add(heartIndex);
+
+                button.textContent = '💗';
+                button.classList.add('heart-found');
+
+                message.innerHTML = `
+                    <span class="heart-announcement">
+                        ¡Encontraste un corazoncito!
+                    </span>
+                    <h3></h3>
+                    <p></p>
+                `;
+
+                message.querySelector('h3').textContent =
+                    heart.title;
+
+                message.querySelector('p').textContent =
+                    heart.message;
+
+                if (isNew) {
+
+                    const rect = button.getBoundingClientRect();
+
+                    createMagic(
+                        rect.left + rect.width / 2,
+                        rect.top + rect.height / 2,
+                        25
+                    );
+                }
+
+                updateProgress();
+
+                if (found.size === 5 && final.hidden) {
+                    showBirthdayCake();
+                }
+
+            } else {
+
+                button.textContent = '♡';
+                button.classList.add('empty-tile');
+
+                message.textContent =
+                    '¡Aquí no hay ninguno! Sigue buscando, princesa. ♡';
+            }
+        });
+
+        grid.appendChild(button);
+    });
+
+    // Mostrar el pastelito
+
+    function showBirthdayCake() {
+
+        final.hidden = false;
+
+        final.innerHTML = `
+            <h2>¡Encontraste todos los corazoncitos!</h2>
+
+            <p>
+                Ahora tengo una última sorpresita para ti...
+            </p>
+
+            <div class="birthday-cake">
+
+                <div class="birthday-candles">
+
+                    <div class="birthday-candle">
+                        <span class="birthday-flame"></span>
+                    </div>
+
+                    <div class="birthday-candle">
+                        <span class="birthday-flame"></span>
+                    </div>
+
+                    <div class="birthday-candle">
+                        <span class="birthday-flame"></span>
+                    </div>
+
+                </div>
+
+                <div class="cake-body">
+                    <div class="cake-frosting"></div>
+                    <div class="cake-age">24</div>
+                    <div class="cake-decoration">
+                        ♡ ♡ ♡ ♡ ♡
+                    </div>
+                </div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <p class="birthday-instruction">
+                ¿Me ayudas a soplar las velitas, princesa?
+            </p>
+
+            <button type="button" class="blow-candles">
+                Soplar las velitas ♡
+            </button>
+
+            <div class="birthday-wish" hidden></div>
+        `;
+
+        const blowButton =
+            final.querySelector('.blow-candles');
+
+        blowButton.addEventListener('click', () => {
+
+            const rect = blowButton.getBoundingClientRect();
+
+            final.querySelector('.birthday-cake')
+                .classList.add('candles-out');
+
+            blowButton.hidden = true;
+
+            final.querySelector('.birthday-instruction')
+                .textContent = '¡Pedimos un deseo juntitas!';
+
+            createMagic(
+                rect.left + rect.width / 2,
+                rect.top + rect.height / 2,
+                85
+            );
+
+            const wish =
+                final.querySelector('.birthday-wish');
+
+            wish.hidden = false;
+
+            const title = document.createElement('h2');
+            title.textContent = 'Mi deseo de cumpleaños';
+
+            wish.appendChild(title);
+
+            surprise.wish.split('\n\n').forEach(text => {
+
+                const paragraph = document.createElement('p');
+
+                paragraph.textContent = text;
+
+                wish.appendChild(paragraph);
+            });
+
+            wish.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+    }
+}

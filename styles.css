@@ -913,3 +913,310 @@ body {
         background-attachment: scroll;
     }
 }
+/* =====================================
+   14. MINIJUEGO DE CUMPLEAÑOS
+===================================== */
+
+.birthday-game {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid var(--pink);
+    text-align: center;
+}
+
+.birthday-game h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(32px, 6vw, 46px);
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--pink-dark);
+    margin-bottom: 18px;
+}
+
+.birthday-progress {
+    font-size: 36px;
+    letter-spacing: 8px;
+    color: var(--pink-dark);
+    margin-top: 20px;
+}
+
+.birthday-counter {
+    font-size: 17px;
+    color: var(--pink-dark);
+    margin-bottom: 20px;
+}
+
+/* Cuadrícula del minijuego */
+
+.birthday-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.birthday-tile {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    min-width: 0;
+    padding: 8px;
+    font-size: clamp(25px, 5vw, 45px);
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #a66b7c15;
+}
+
+.birthday-tile::before {
+    content: '';
+    position: absolute;
+    inset: 5px;
+    border: 1px solid #d9a5b380;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.birthday-tile:hover {
+    background: var(--pink-light);
+    transform: translateY(-3px);
+}
+
+.birthday-tile.heart-found {
+    background: #F8DFE8;
+    border-color: var(--pink);
+    animation: birthdayHeart 0.6s ease;
+}
+
+.birthday-tile.empty-tile {
+    background: #F8EEEE;
+    color: var(--pink);
+}
+
+@keyframes birthdayHeart {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* Mensajitos secretos */
+
+.birthday-message {
+    padding: 22px 18px;
+    margin: 25px 0;
+    border: 1px solid var(--pink);
+    border-radius: 15px;
+    background: #FBE8ED;
+    animation: fadeIn 0.6s ease;
+}
+
+.heart-announcement {
+    font-size: 16px;
+    font-style: italic;
+    color: var(--pink-dark);
+}
+
+.birthday-message h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--pink-dark);
+    margin: 12px 0;
+}
+
+/* Sorpresa final */
+
+.birthday-final {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid var(--pink);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Pastelito */
+
+.birthday-cake {
+    position: relative;
+    width: 240px;
+    max-width: 100%;
+    margin: 35px auto 25px;
+    padding-top: 30px;
+}
+
+.birthday-candles {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.birthday-candle {
+    position: relative;
+    width: 13px;
+    height: 48px;
+    border-radius: 4px 4px 0 0;
+
+    background: repeating-linear-gradient(
+        -35deg,
+        #C68DA7 0px,
+        #C68DA7 8px,
+        #FBE3EB 8px,
+        #FBE3EB 14px
+    );
+}
+
+/* Llamitas animadas */
+
+.birthday-flame {
+    position: absolute;
+    top: -29px;
+    left: 50%;
+    width: 15px;
+    height: 25px;
+    border-radius: 50% 50% 45% 45%;
+
+    background: radial-gradient(
+        ellipse at bottom,
+        #FFF9C9,
+        #FFD36E 45%,
+        #ECA34C
+    );
+
+    box-shadow:
+        0 0 12px #FFD36E,
+        0 0 25px #FFD36E90;
+
+    transform: translateX(-50%);
+    transform-origin: bottom;
+    animation: birthdayFlame 0.8s infinite alternate;
+}
+
+@keyframes birthdayFlame {
+    from {
+        transform: translateX(-50%) rotate(-5deg) scale(1);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(5deg) scale(0.9);
+    }
+}
+
+/* Apagar las velitas */
+
+.candles-out .birthday-flame {
+    animation: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+/* Cuerpo del pastel */
+
+.cake-body {
+    position: relative;
+    height: 130px;
+    background: linear-gradient(
+        to bottom,
+        #E9A9BD,
+        #D98EA8
+    );
+    border-radius: 18px 18px 12px 12px;
+    border: 1px solid #C98DA5;
+    overflow: hidden;
+}
+
+.cake-frosting {
+    height: 30px;
+    background: #FFF2E5;
+    border-radius: 0 0 45% 45%;
+    box-shadow: 0 5px 0 #F8D7E1;
+}
+
+.cake-age {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    line-height: 1.3;
+    color: #FFF8F2;
+}
+
+.cake-decoration {
+    font-size: 21px;
+    letter-spacing: 7px;
+    color: #FFF2E5;
+}
+
+.cake-plate {
+    width: 100%;
+    height: 12px;
+    border-radius: 50%;
+    background: #E5C9D3;
+    box-shadow: 0 5px 10px #a66b7c20;
+}
+
+/* Botón para soplar */
+
+.blow-candles {
+    background: var(--pink-dark);
+    color: white;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.blow-candles:hover {
+    background: #905669;
+    transform: translateY(-3px);
+}
+
+/* Deseo secreto */
+
+.birthday-wish {
+    margin-top: 30px;
+    padding: 25px 18px;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    animation: fadeIn 1s ease;
+    scroll-margin-top: 20px;
+}
+
+.birthday-wish p {
+    margin-bottom: 18px;
+    white-space: pre-line;
+}
+
+.birthday-wish p:last-child {
+    margin-bottom: 0;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+
+    .birthday-grid {
+        gap: 8px;
+    }
+
+    .birthday-tile {
+        border-radius: 10px;
+        padding: 4px;
+    }
+
+    .birthday-tile::before {
+        inset: 3px;
+        border-radius: 7px;
+    }
+
+    .birthday-message,
+    .birthday-wish {
+        padding: 18px 12px;
+    }
+
+    .birthday-progress {
+        font-size: 30px;
+        letter-spacing: 5px;
+    }
+}
