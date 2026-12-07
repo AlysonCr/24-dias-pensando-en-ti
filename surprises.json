@@ -61,6 +61,33 @@
     "closingPhrase": "Entre todas las maravillas de la Tierra, qué bonito fue coincidir contigo.",
     "song": "",
     "audio": ""
+},
+"6": {
+    "type": "image",
+    "title": "Palabras que guardo en mi corazón",
+    "subtitle": "Entre páginas, películas y un poquito de magia",
+    "message": "¡Feliz día seis, mi princesa!\n\nHoy quería compartir contigo un pedacito de aquellas historias que me gustan mucho. No sé si lo has notado, pero soy amante del romance en cualquier presentación.\n\nSiempre he pensado que hay libros y películas que tienen una manera muy bonita de explicar aquello que muchas veces no sabemos expresar con nuestras propias palabras.\n\nHay frases que se quedan guardadas en nuestro corazón y que, con el paso del tiempo, comienzan a tener un significado diferente, especialmente cuando conocemos a alguien que nos hace recordarlas.\n\nTambién quería compartirte un poquito de ese mundo de fantasía que tanto me gusta, porque amo las películas de Studio Ghibli y la manera tan hermosa en la que representan los sentimientos humanos.\n\nEspero que disfrutes estas pequeñas frases tanto como yo y que algún día podamos compartir alguna de estas historias juntitas.",
+    "signature": "Con amor,\ntu Alysita. ♡",
+    "image": "",
+    "images": [
+        {
+            "src": "assets/images/principito-dia-6.png",
+            "caption": "Libro: El principito",
+            "credit": "Antoine de Saint-Exupéry (1943)",
+            "description": "Esta es una de las frases que más me gustan de El principito, porque nos habla de cómo el tiempo, el cariño y los pequeños momentos que compartimos con alguien hacen que esa persona se vuelva especial para nosotros.\n\nEn el mundo pueden existir miles de rosas, todas igual de hermosas, pero es el vínculo que construimos con una de ellas lo que la hace diferente a las demás.\n\nY creo que eso es algo muy bonito de conocer a una persona. Poco a poco, entre conversaciones, risas, momentos bonitos e incluso momentos difíciles, esa persona comienza a ocupar un lugar especial en nuestro corazón.\n\nY eso es algo que me ha sucedido contigo.",
+            "width": "100%"
+        },
+        {
+            "src": "assets/images/castillo-dia-6.png",
+            "caption": "Película: El castillo vagabundo",
+            "credit": "Hayao Miyazaki — Studio Ghibli (2004)",
+            "description": "Esta frase pertenece a una de mis películas favoritas de Studio Ghibli.\n\nSiempre he interpretado esta frase como una manera de representar lo complejo que es tener un corazón capaz de sentir tantas cosas. A veces, querer a alguien implica experimentar miedo, tristeza, preocupación y cierta vulnerabilidad, pero también nos permite sentir ilusión, felicidad y un cariño inmenso.\n\nY aunque en ocasiones pueda resultar difícil sentir tanto, me parece hermoso tener la capacidad de emocionarnos por las pequeñas cosas, de querer a alguien y de encontrar felicidad en su existencia.\n\nQuizá un corazón sea una pesada carga, pero también es una de las cosas más bonitas que tenemos.",
+            "width": "100%"
+        }
+    ],
+    "closingPhrase": "Qué bonito es encontrar en mis historias favoritas palabras que me hacen pensar en ti.",
+    "song": "",
+    "audio": ""
 }
 
 }

@@ -328,6 +328,21 @@ if (Array.isArray(surprise.images)) {
 
             container.appendChild(credit);
         }
+        // Mostrar descripción de la imagen
+if (item.description) {
+
+    const description = document.createElement('p');
+
+    description.textContent = item.description;
+    description.style.whiteSpace = 'pre-line';
+    description.style.textAlign = 'center';
+    description.style.fontSize = '1em';
+    description.style.lineHeight = '1.8';
+    description.style.marginTop = '20px';
+    description.style.marginBottom = '30px';
+
+    container.appendChild(description);
+}
 
         content.appendChild(container);
     });
