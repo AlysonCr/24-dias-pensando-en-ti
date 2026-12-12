@@ -229,6 +229,121 @@
   "image": "assets/images/cancion-dia-11.jpg",
   "song": "https://open.spotify.com/search/La%20gloria%20eres%20tu%20Luis%20Miguel",
   "audio": ""
-}
+},
+"12": {
+    "type": "bouquet",
+    "title": "En todos los idiomas, te amo",
+    "subtitle": "Distintas palabras, un mismo sentimiento",
+    "message": "¡Feliz día doce, mi princesa!\n\nHoy llegamos a la mitad de nuestro pequeño calendario y quería regalarte algo un poquito especial.\n\nMe parece curioso cómo existen tantas maneras de expresar un mismo sentimiento. Tantas palabras, tantos idiomas y tantas formas de decirle a alguien cuánto significa para nosotros.\n\nY aun si aprendiera cada una de ellas, creo que seguiría buscando nuevas maneras de expresarte lo mucho que te adoro.\n\nAsí que hoy quise regalarte unas florecitas que, aunque no puedas sostener físicamente entre tus manos, espero que puedan alegrar un poquito tu corazón.\n\nPresiona el botón y deja que florezcan para ti.",
+    "signature": "Con amor,\ntu Alysita. ♡",
+    "image": "",
+    "song": "",
+    "audio": "",
+    "bouquetImage": "assets/images/ramo-dia-12.png",
+    "languages": [
+      {
+        "language": "Español",
+        "phrase": "Te amo"
+      },
+      {
+        "language": "Inglés",
+        "phrase": "I love you"
+      },
+      {
+        "language": "Francés",
+        "phrase": "Je t’aime"
+      },
+      {
+        "language": "Italiano",
+        "phrase": "Ti amo"
+      },
+      {
+        "language": "Portugués",
+        "phrase": "Eu te amo"
+      },
+      {
+        "language": "Alemán",
+        "phrase": "Ich liebe dich"
+      },
+      {
+        "language": "Neerlandés",
+        "phrase": "Ik hou van jou"
+      },
+      {
+        "language": "Sueco",
+        "phrase": "Jag älskar dig"
+      },
+      {
+        "language": "Noruego",
+        "phrase": "Jeg elsker deg"
+      },
+      {
+        "language": "Finlandés",
+        "phrase": "Rakastan sinua"
+      },
+      {
+        "language": "Danés",
+        "phrase": "Jeg elsker dig"
+      },
+      {
+        "language": "Polaco",
+        "phrase": "Kocham cię"
+      },
+      {
+        "language": "Rumano",
+        "phrase": "Te iubesc"
+      },
+      {
+        "language": "Griego",
+        "phrase": "Σ’ αγαπώ"
+      },
+      {
+        "language": "Ruso",
+        "phrase": "Я тебя люблю"
+      },
+      {
+        "language": "Ucraniano",
+        "phrase": "Я тебе кохаю"
+      },
+      {
+        "language": "Turco",
+        "phrase": "Seni seviyorum"
+      },
+      {
+        "language": "Japonés",
+        "phrase": "愛してる"
+      },
+      {
+        "language": "Coreano",
+        "phrase": "사랑해"
+      },
+      {
+        "language": "Mandarín",
+        "phrase": "我爱你"
+      },
+      {
+        "language": "Catalán",
+        "phrase": "T’estimo"
+      },
+      {
+        "language": "Filipino",
+        "phrase": "Mahal kita"
+      },
+      {
+        "language": "Indonesio",
+        "phrase": "Aku cinta kamu"
+      },
+      {
+        "language": "Suajili",
+        "phrase": "Nakupenda"
+      },
+      {
+        "language": "Guaraní",
+        "phrase": "Rohayhu"
+      }
+    ],
+    "dedication": "Podría aprender a decirte que te amo en todos los idiomas del mundo, pero qué dicha sería algún día poder decírtelo mirándote a los ojos."
+  }
+
 
 }

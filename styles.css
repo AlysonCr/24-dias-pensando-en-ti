@@ -1220,3 +1220,42 @@ body {
         letter-spacing: 5px;
     }
 }
+/* 15. RAMITO DE AMOR — DÍA 12 */
+.love-bouquet { margin: 30px auto 0; max-width: 560px; padding: 18px 10px; border: 1px solid #e5c9cf; border-radius: 16px; background: #fffaf5; }
+.love-words { min-height: 110px; display: flex; flex-direction: column; justify-content: center; }
+.love-phrase { font-size: clamp(28px, 6vw, 48px); color: #a66b7c; font-weight: 600; line-height: 1.25; }
+.love-language { font-size: 17px; color: #987780; }
+.love-stage { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; }
+.love-picture { --reveal: 100%; position: absolute; inset: 0; background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply; clip-path: inset(var(--reveal) 0 0 0); transition: clip-path 1.4s ease; }
+.love-sparkles { position: absolute; inset: 5% 0 auto; color: #c9a66b; letter-spacing: 24px; pointer-events: none; animation: love-twinkle 2s ease-in-out infinite alternate; }
+.love-progress { height: 5px; background: #f1dfe5; border-radius: 8px; overflow: hidden; margin: 12px 15px 0; }
+.love-progress span { display: block; height: 100%; width: 0; background: #d49bb0; transition: width .5s ease; }
+.love-count { font-size: 15px; color: #987780; }
+.love-start { border: 1px solid #d9a5b3; border-radius: 30px; background: #a66b7c; color: white; padding: 10px 22px; font-size: 19px; margin: 16px auto 4px; }
+.love-start:disabled { opacity: .65; cursor: default; }
+.love-ending { padding: 15px 5px; animation: fadeIn 1.2s ease both; }
+.love-ending h3 { font-family: 'Great Vibes', cursive; font-size: clamp(30px, 6vw, 44px); font-weight: 400; color: #a66b7c; margin: 10px 0; }
+.love-ending p { margin: 12px 0; font-style: italic; }
+.love-word-in { animation: love-word-in .65s ease both; }
+@keyframes love-word-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes love-twinkle { from { opacity: .25; } to { opacity: .9; } }
+
+/* Floración real del día 12 */
+.love-garden { position:absolute; inset:0; opacity:1; transition:opacity 1.8s ease; }
+.love-garden svg { width:100%; height:100%; overflow:visible; }
+.love-bouquet .love-picture { clip-path:none; opacity:0; transition:opacity 1.8s ease; }
+.love-complete .love-picture { opacity:1; }
+.love-complete .love-garden { opacity:0; }
+.lily-stem { fill:none; stroke:#81976d; stroke-width:3; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; }
+.lily-leaf { fill:#9cae83; opacity:0; transform:scale(0); }
+.lily-head,.lily-petal,.lily-center,.lily-bud { opacity:0; transform:scale(0); }
+.growing .lily-stem { animation:lily-grow 2.6s var(--delay) ease-out forwards; }
+.growing .lily-leaf { animation:lily-open 1.5s calc(var(--delay) + 1.3s) ease-out forwards; }
+.growing .lily-head { animation:lily-open .8s calc(var(--delay) + 2.3s) ease-out forwards; }
+.growing .lily-bud { animation:lily-bud 2s calc(var(--delay) + 2.3s) ease both; }
+.growing .lily-petal { animation:lily-open 2s calc(var(--delay) + 3s + var(--petal)) cubic-bezier(.2,.8,.3,1) forwards; }
+.growing .lily-center { animation:lily-open 1s calc(var(--delay) + 4.4s) ease forwards; }
+@keyframes lily-grow { to { stroke-dashoffset:0; } }
+@keyframes lily-open { to { opacity:1; transform:scale(1); } }
+@keyframes lily-bud { 0% {opacity:0;transform:scale(.2)} 35% {opacity:1;transform:scale(1)} 100% {opacity:0;transform:scale(.3)} }
+@media(prefers-reduced-motion:reduce){.growing .lily-stem{stroke-dashoffset:0}.growing .lily-leaf,.growing .lily-head,.growing .lily-petal,.growing .lily-center{opacity:1;transform:none}}
