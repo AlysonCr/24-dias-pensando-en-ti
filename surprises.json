@@ -343,7 +343,36 @@
       }
     ],
     "dedication": "Podría aprender a decirte que te amo en todos los idiomas del mundo, pero qué dicha sería algún día poder decírtelo mirándote a los ojos."
-  }
+  },
+
+"13": {
+  "type": "image",
+  "title": "Si tu esencia fuera un perfume",
+  "subtitle": "Una fragancia inspirada en la belleza de tu ser",
+  "message": "¡Feliz día trece, mi princesa!\n\nLos perfumes a mí me encantan, podría decirse que soy una adicta a ellos y, si fuera millonaria, definitivamente tendría mi propia colección llena de perfumes.\n\nY sabes, los perfumes pueden llegar a ser muy complejos, y aunque te digan qué notas trae cada perfume, es hasta que lo hueles que puedes sentir la combinación de cada aroma. Y pensando en eso, en lo mucho que me gustan, pensé en cómo sería una fragancia si estuviera inspirada en ti, no solamente en las cosas que te gustan, sino también en la belleza que encuentro en tu manera de ser y personalidad.\n\n¿No te pasa que hueles algo y recuerdos vienen a tu mente? Siempre me ha parecido curioso cómo un aroma puede hacernos recordar a una persona, un lugar o incluso un momento de nuestra vida.\n\nY aunque todavía no conozco el aroma que tendría abrazarte, me gusta imaginar una fragancia que reúna todas aquellas pequeñas cosas que me hacen pensar en ti.\n\nUna fragancia dulce, porque sé lo mucho que amas lo dulce. Delicada, pero con carácter. Una que tenga la suavidad de las flores y la calidez de aquello que nos hace sentir en casa.\n\nAsí que hoy me he tomado la libertad de convertirme en perfumista y diseñar una fragancia especialmente para ti, inspirada en cómo pienso que serías si fueras un perfume.\n\nTe presento L'Essence de Milena, una fragancia de edición única, inspirada en una de las personitas más bonitas que he tenido la dicha de conocer.",
+  "signature": "Con amor,\ntu Alysita. ♡",
+  "image": "",
+  "images": [
+    {
+      "src": "assets/images/perfume-dia-13.png",
+      "caption": "L'Essence de Milena",
+      "credit": "La délicatesse d'une âme mystérieuse",
+      "description": "Una fragancia que no revela todos sus secretos en el primer encuentro.\n\nSu dulzura cautiva, su delicadeza invita a acercarse y su carácter despierta la curiosidad de descubrir aquello que guarda en su interior.\n\nEntre la suavidad de los lirios, la intensidad de las rosas y la calidez de la vainilla, nace una composición llena de contrastes.\n\nDulce, pero con carácter.\nDelicada, pero intensa.\nMisteriosa y difícil de olvidar.\n\nUna esencia que no pretende ser comprendida de inmediato, sino descubierta poco a poco.",
+      "width": "100%"
+    },
+    {
+      "src": "assets/images/notas-dia-13.png",
+      "caption": "Los secretos de tu esencia",
+      "credit": "Floral · Gourmand · Amaderada",
+      "description": "NOTAS DE SALIDA.\nFrambuesa, durazno blanco y pimienta rosa.\n\nElegí la frambuesa y el durazno blanco para representar esa dulzura que encuentro en ti, esa manera tan bonita en la que puedes llegar a cautivarme. La pimienta rosa rompe un poco con esa dulzura, aportando un toque atrevido y dejando ver ese carácter fuerte que también forma parte de ti.\n\nNOTAS DE CORAZÓN\nLirios rosados, jazmín blanco y rosa oscura.\n\nLos lirios representan tu ternura, el jazmín blanco esa sensibilidad que guardas en tu interior y la rosa oscura esa belleza intensa, elegante y misteriosa que encuentro en ti. Me gusta imaginar cómo estas tres flores podrían complementarse, aun siendo tan diferentes entre sí.\n\nNOTAS DE FONDO\nVainilla de Madagascar, ámbar oscuro y sándalo.\n\nLa vainilla conserva tu dulzura, mientras que el ámbar aporta profundidad y misterio, representando aquellas partes de ti que prefieres guardar para ti misma. El sándalo representa tu carácter firme y esa presencia tuya que permanece en mis pensamientos.\n\nCada uno de estos aromas fue elegido pensando en ti, en tus contrastes y en las distintas facetas de tu personalidad que he podido conocer.",
+      "width": "100%"
+    }
+  ],
+  "closingPhrase": "Si algún día pudiera conocer el aroma de tus abrazos, quizá descubriría que ninguna fragancia que pudiera imaginar sería tan bonita como tu propia esencia. ♡",
+  "song": "",
+  "audio": ""
+}
+
 
 
 }
