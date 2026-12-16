@@ -226,7 +226,7 @@
   "subtitle": "Un bolero y una noche de diciembre",
   "message": "¡Feliz día once, mi princesa!\n\nÚltimamente, entre tantas canciones bonitas que he estado escuchando, me he puesto a imaginar cómo sería compartir una Navidad contigo.\n\nMe imagino decorando un arbolito juntitas, preparando algo rico para comer, envolviendo regalitos y escuchando esas canciones antiguas que tanto me gustan.\n\nY quizá, entre las luces de Navidad y alguna de esas melodías románticas, reuniría un poquito de valor para pedirte que bailaras conmigo.\n\nNo sé bailar y lo sabes, pero tendría la excusa perfecta para sostenerte entre mis brazos y tenerte más cerca.\n\nHay algo muy bonito en imaginar momentos tan sencillos contigo, princesa.\n\nHoy quiero dedicarte un bolero que me hizo pensar en ti, en lo hermosa que me pareces y en esa manera tan bonita en la que mis ojos te contemplarían si te tuviera frente a mí.\n\nQuizá algún día podamos bailar esta canción o cualquier otra juntitas, sin importar si es Navidad o una noche cualquiera, sin necesitar una ocasión especial para disfrutar de nuestra compañía.\n\nMientras tanto, permíteme dedicarte esta pequeña serenata desde la distancia.",
   "signature": "Con amor,\ntu Alysita. ♡",
-  "image": "assets/images/cancion-dia-11.jpg",
+  "image": "assets/images/cancion-dia-11.jfif",
   "song": "https://open.spotify.com/search/La%20gloria%20eres%20tu%20Luis%20Miguel",
   "audio": ""
 },
@@ -382,7 +382,7 @@
   "image": "",
   "images": [
     {
-      "src": "assets/images/pintura-dia-14.jpg",
+      "src": "assets/images/pintura-dia-14.jfif",
       "caption": "The Soul of the Rose — El alma de la rosa",
       "credit": "John William Waterhouse, 1908.",
       "description": "Viendo esta pintura, hubo algo que me llamó la atención, que me cautivó, y es la delicadeza con la que aquella mujer se detiene a apreciar la belleza de una rosa. La mayoría de las personas no se toman el tiempo de admirar las flores o de tomarlas con tanta delicadeza.\n\nMe gusta pensar que la belleza no siempre necesita ser comprendida, que a veces basta con detenernos un instante y permitirnos contemplarla.\n\nY quizá sea eso lo que me sucede contigo. Entre tantas cosas que existen en este mundo, encuentro en ti una belleza que despierta mi curiosidad, mi sensibilidad y mis deseos de crear.\n\nSi tuviera las habilidades de un pintor, seguramente encontrarías pequeños vestigios de ti en cada uno de mis lienzos.",
@@ -410,6 +410,82 @@
     }
   ],
   "closingPhrase": "Qué bonito sería algún día guardar fotografías de nosotras y no solamente imaginarlas. ♡",
+  "song": "",
+  "audio": ""
+},
+"16": {
+  "type": "image",
+  "title": "Cositas que me recuerdan a ti",
+  "subtitle": "Pequeños pedacitos de ti en mi vida cotidiana.",
+  "message": "¡Feliz día dieciséis, mi princesa!\n\n¿Sabes qué me parece curioso de querer a alguien? Que, sin darte cuenta, comienzas a encontrar pequeños pedacitos de esa persona en las cosas más cotidianas. En cosas a las que antes simplemente no les prestabas atención, ni mucho menos importancia.\n\nMe pasa mucho contigo. Puedo estar viendo redes sociales, escuchando música, caminando por algún lugar o simplemente haciendo mis cosas y, de repente, encontrar algo que me haga pensar en ti.\n\nA veces son cosas que sé que te gustan, otras veces son cosas que me recuerdan a tu personalidad y, en otras ocasiones, simplemente son cositas bonitas que me gustaría compartir contigo.\n\nMe parece lindo cómo, aun estando tan lejos, te has hecho presente en tantos pequeños momentos de mis días.\n\nAsí que hoy quise hacerte una pequeña lista o colección, como desees llamarlo, de algunas de esas cosas que, cuando las veo, hacen que aparezcas en mis pensamientos y pueden haber muchas cosas, pero coloque solo algunas.",
+  "signature": "Con amor,\ntu Alysita. ♡",
+  "image": "",
+  "images": [
+    {
+      "src": "assets/images/flores-dia-16.jfif",
+      "caption": "01. Las flores",
+      "credit": "",
+      "description": "No importa qué tipo de flores sean, cada vez que veo unas florecitas bonitas, solo puedo pensar en lo mucho que te gustarían. Incluso me encuentro imaginando qué combinaciones podría hacer para regalarte un ramito y lo lindo que sería verte recibirlo.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/conejitos-dia-16.jfif",
+      "caption": "02. Los conejitos",
+      "credit": "",
+      "description": "Definitivamente, no puedo ver un conejito sin pensar en ti. Especialmente cuando tienen esos cachetitos tan lindos que me recuerdan muchísimo a los tuyos. Me dan las mismas ganas de llenarlos de besitos que me dan tus cachetitos.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/maquillaje-dia-16.jfif",
+      "caption": "03. El maquillaje",
+      "credit": "",
+      "description": "Sabes perfectamente que no sé prácticamente nada de maquillaje. Sin embargo, desde que te conocí, he aprendido sobre productos y marcas que ni siquiera sabía que existían. Ahora hasta me detengo a ver maquillajes bonitos porque pienso en cuáles podrían gustarte.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/jennie-dia-16.jfif",
+      "caption": "04. Jennie Kim",
+      "credit": "",
+      "description": "Desde que te conocí y supe que tu bias era Jennie, comencé a prestarle un poquito más de atención. Pero conforme fui conociendo tu personalidad, comprendí perfectamente por qué te gusta tanto. Y es que eres tan Jennie en tantas cositas que inevitablemente termino pensando en ti cuando la veo.\n\nMi Jennie personal.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/rosa-dia-16.jfif",
+      "caption": "05. El color rosa",
+      "credit": "",
+      "description": "Nunca había conocido a alguien que amara tanto un color como tú amas el rosa. Me parece muy lindo cómo has hecho de ese color una parte tan especial de ti. Creo que, desde que te conocí, el rosa dejó de ser simplemente un color para mí, porque ahora también es una manera de recordarte.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/ariana-dia-16.jfif",
+      "caption": "06. Las canciones de Ariana Grande",
+      "credit": "",
+      "description": "Poco a poco fui conociendo el amor que le tienes a Ariana y a su música. Incluso terminé escuchándola mucho más de lo que solía hacerlo.\n\nMe gusta detenerme a comprender la profundidad de las letras de sus canciones y tratar de entender por qué te identificas tanto con algunas de ellas. De alguna manera, siento que conocer la música que amas también me permite conocer un poquito más de ti.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/monitos-dia-16.jfif",
+      "caption": "07. Los moñitos",
+      "credit": "",
+      "description": "Los moñitos en el cabello, en la ropa o en cualquier cosita bonita siempre terminan haciéndome pensar en ti. No sé cuántas veces he visto algún accesorio con un lacito y he pensado: «Ay, esto le encantaría a mi Lenita».\n\nAdemás, siento que los moñitos tienen esa delicadeza y ternura que tanto me recuerdan a ti.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/peluches-dia-16.jfif",
+      "caption": "08. Los peluchitos",
+      "credit": "",
+      "description": "Dios mío, princesa. Si supieras las ganas que me dan de comprarte peluchitos cada vez que veo alguno bonito. Sé lo mucho que los amas y me hace ilusión imaginarte abrazándolos.\n\nSi estuviera en mis posibilidades, seguramente terminarías con una habitación llena de peluchitos por mi culpa.",
+      "width": "60%"
+    },
+    {
+      "src": "assets/images/unas-dia-16.jfif",
+      "caption": "09. Los diseños de uñas",
+      "credit": "",
+      "description": "Cada vez que veo algún diseño bonito de uñas, pienso en cómo se vería en tus manitas y en si sería un diseño que elegirías.\n\nAdemás, amo esa pequeña tradición que tenemos de que, cada vez que te haces las uñitas, tienes que enseñármelas. Me hace mucha ilusión ver qué diseño elegiste, qué color utilizaste y lo bonitas que te quedaron.\n\nEspero que nunca perdamos esa pequeña costumbre. ♡",
+      "width": "60%"
+    }
+  ],
+  "closingPhrase": "Es hermoso descubrir que, sin siquiera estar físicamente a mi lado, has dejado esas pequeñas marcas de ti en tantas cosas que forman parte de mis días. ♡",
   "song": "",
   "audio": ""
 }
